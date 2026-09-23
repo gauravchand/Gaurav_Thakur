@@ -1,5 +1,5 @@
 # 💫 About Me:
-## Hi there! 👋<br><br>I'm an IT Support Engineer with a passion for building practical solutions. I focus on continuous improvement, striving to get a bit better every day.<br><br>- 🔭 **Currently working on:** Building solutions for real-world problem statements.<br>- 🌱 **Learning & Exploring:** Cloud Computing, Web Development, and Data Analysis.<br>- 🕵️ **Interests:** OSINT (Open Source Intelligence) & Cybersecurity.<br>- ⚡ **Motto:** Improving a bit daily.
+## Hi there! 👋<br><br>I'm a Network Engineer (1+ YOE) with a passion for building practical solutions. I focus on continuous improvement, striving to get a bit better every day.<br><br>- 🔭 **Currently working on:** Building solutions for real-world problem statements.<br>- 🌱 **Learning & Exploring:** Cloud Computing, Web Development.<br>- 🕵️ **Interests:** OSINT (Open Source Intelligence) & Cybersecurity.<br>- ⚡ **Motto:** Improving a bit daily.
 
 
 ## 🌐 Socials:
